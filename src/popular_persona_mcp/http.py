@@ -67,7 +67,12 @@ class RateLimitMiddleware:
             self.hits.clear()
 
 
-def build_http_app(mcp: MCPServer):
+def rate_limit_per_minute() -> int:
+    return int(os.environ.get("RATE_LIMIT_PER_MINUTE", "120"))
+
+
+def build_starlette_app(mcp: MCPServer):
+    """The MCP HTTP app without the rate limiter."""
     allowed_hosts = [h.strip() for h in os.environ.get("ALLOWED_HOSTS", "").split(",") if h.strip()]
     security = TransportSecuritySettings(
         enable_dns_rebinding_protection=bool(allowed_hosts),
@@ -81,7 +86,7 @@ def build_http_app(mcp: MCPServer):
             "https://github.com/aliardaf1/popular-persona-mcp-hub\n"
         )
 
-    app = mcp.streamable_http_app(
+    return mcp.streamable_http_app(
         streamable_http_path="/mcp",
         stateless_http=True,
         json_response=True,
@@ -89,8 +94,10 @@ def build_http_app(mcp: MCPServer):
         transport_security=security,
         host="0.0.0.0",
     )
-    per_minute = int(os.environ.get("RATE_LIMIT_PER_MINUTE", "120"))
-    return RateLimitMiddleware(app, per_minute)
+
+
+def build_http_app(mcp: MCPServer):
+    return RateLimitMiddleware(build_starlette_app(mcp), rate_limit_per_minute())
 
 
 def run_http(mcp: MCPServer, host: str | None = None, port: int | None = None) -> None:
