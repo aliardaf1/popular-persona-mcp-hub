@@ -8,11 +8,12 @@ and two tools let the model list characters and switch into one on request.
 
 from __future__ import annotations
 
+import argparse
 import sys
 
 from mcp.server.mcpserver import MCPServer
 
-from .characters import Character, load_characters
+from .characters import BUNDLED_DIR, Character, character_dirs, load_characters
 
 SERVER_NAME = "popular-persona"
 
@@ -48,8 +49,13 @@ def persona_instructions(char: Character) -> str:
     return PERSONA_RULES.format(name=char.name, source=char.source, profile=char.profile)
 
 
-def build_server() -> MCPServer:
-    characters, problems = load_characters()
+MAX_ID_LENGTH = 100
+
+
+def build_server(include_user_dir: bool = True) -> MCPServer:
+    """Build the server. A public (HTTP) server passes include_user_dir=False so only the
+    reviewed, bundled characters are ever served."""
+    characters, problems = load_characters(character_dirs() if include_user_dir else [BUNDLED_DIR])
     for problem in problems:
         print(f"[popular-persona] warning: {problem}", file=sys.stderr)
 
@@ -93,6 +99,8 @@ def build_server() -> MCPServer:
         """Get the full instructions for roleplaying a character. Use this when the user asks you
         to talk or act like one of the characters from list_characters. Follow the returned
         instructions for the rest of the conversation."""
+        if len(character_id) > MAX_ID_LENGTH:
+            return "Character id is too long. Use list_characters to see the ids."
         key = character_id.strip().lower().lstrip("/").replace(" ", "")
         char = characters.get(key) or next(
             (c for c in characters.values() if c.name.lower().replace(" ", "") == key), None
@@ -106,7 +114,18 @@ def build_server() -> MCPServer:
 
 
 def main() -> None:
-    build_server().run()
+    parser = argparse.ArgumentParser(description="Popular Persona MCP Hub server")
+    parser.add_argument("--http", action="store_true", help="serve over HTTP instead of stdio")
+    parser.add_argument("--host", default=None, help="HTTP host (default 0.0.0.0, or $HOST)")
+    parser.add_argument("--port", type=int, default=None, help="HTTP port (default 8000, or $PORT)")
+    args = parser.parse_args()
+
+    if args.http:
+        from .http import run_http
+
+        run_http(build_server(include_user_dir=False), host=args.host, port=args.port)
+    else:
+        build_server().run()
 
 
 if __name__ == "__main__":
