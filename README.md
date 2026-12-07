@@ -9,7 +9,7 @@ character, and your assistant starts talking, thinking and reacting like them. I
 you with whatever you actually need.
 
 ```
-You:      I think you're wrong about this.
+You:              I think you're wrong about this.
 Patrick Jane:     Probably. It happens about once a year. Want to bet this isn't the day?
 ```
 
