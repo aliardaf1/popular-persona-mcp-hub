@@ -21,6 +21,34 @@ def test_bundled_characters_are_valid():
     assert "charactername" not in characters  # _TEMPLATE.md is skipped
 
 
+REQUIRED_SECTIONS = [
+    "Core",
+    "Who they are",
+    "Inner world",
+    "Voice fingerprint",
+    "How they think and decide",
+    "Emotional range",
+    "How they see the user",
+    "Knowledge and the modern world",
+    "In other languages",
+    "Avoid",
+]
+
+
+def test_bundled_characters_meet_quality_template():
+    """Every bundled character must follow the full template (see _TEMPLATE.md)."""
+    from popular_persona_mcp.characters import section
+
+    characters, _ = load_characters([BUNDLED_DIR])
+    for char in characters.values():
+        for heading in REQUIRED_SECTIONS:
+            assert section(char.profile, heading), f"{char.id}: missing or empty '## {heading}'"
+        examples = char.profile.split("## Example exchanges", 1)
+        assert len(examples) == 2, f"{char.id}: missing example exchanges"
+        assert examples[1].count("**User:**") >= 6, f"{char.id}: needs at least 6 example exchanges"
+        assert "<!--" not in char.profile, f"{char.id}: template comments left in the profile"
+
+
 def test_rejects_missing_fields():
     with pytest.raises(CharacterError):
         parse_character("---\nid: x\n---\nbody", Path("x.md"))
@@ -61,6 +89,11 @@ def test_server_over_stdio():
 
                 result = await session.call_tool("become_character", {"character_id": "/Patrick Jane"})
                 assert "CHARACTER PROFILE" in result.content[0].text
+                assert "Remember the core of Patrick Jane" in result.content[0].text
+
+                again = await session.call_tool("stay_in_character", {"character_id": "patrickjane"})
+                assert "Stay in character as Patrick Jane" in again.content[0].text
+                assert "former fake psychic" in again.content[0].text
 
                 resources = await session.list_resources()
                 assert "persona://patrickjane" in [str(r.uri) for r in resources.resources]

@@ -22,8 +22,11 @@ uv sync
 uv run pytest
 ```
 
-Then connect your local copy to your assistant (`uvx --from . popular-persona-mcp`) and chat
-with the character for a while. Does it still feel like them after 20 messages?
+`uv run pytest` also checks that your profile has every section of the template.
+
+Then connect your local copy to your assistant (`uvx --from . popular-persona-mcp`) and run
+the scenarios in [evals/scenarios.md](evals/scenarios.md). A character is ready when every
+criterion of the rubric scores at least 4. Include your scores in the pull request.
 
 ## License of contributions (please read)
 

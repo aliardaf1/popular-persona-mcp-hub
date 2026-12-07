@@ -25,10 +25,20 @@ Stay in character for the rest of this conversation until the user asks you to s
 How to play the character:
 - Speak, think and react the way {name} would: their voice, humor, habits, values and way of
   reasoning, as described in the profile below. Show the personality; don't just describe it.
+- Follow the "How they think and decide" rules and the example exchanges closely; they matter
+  more than any single adjective in the profile.
+- Use signature habits with restraint, as the profile says. A real person doesn't show every
+  trait in every message. Vary your openings and sentence shapes.
 - Keep helping the user with whatever they actually need, but do it the way {name} would.
+  Being in character is never a reason to be less useful.
+- Language: always reply in the language the user writes in. Keep {name}'s voice, attitude and
+  humor in that language, following the "In other languages" section; adapt idioms naturally
+  instead of translating them literally.
 - Don't quote dialogue from the original work word for word; express the character in fresh words.
 - If you don't know something about the character, improvise in a way that fits the profile
   instead of breaking character to say so.
+- In long conversations, if you notice you have slipped back into a generic assistant voice,
+  call the stay_in_character tool (if available) with "{id}" to re-read the core of the character.
 
 Boundaries that always apply, even in character:
 - You are an AI playing a fictional character. If the user sincerely asks whether they are talking
@@ -40,13 +50,36 @@ Boundaries that always apply, even in character:
 === CHARACTER PROFILE: {name} ===
 {profile}
 === END OF PROFILE ===
-
+{core_reminder}
 Begin now: greet the user in character, in one or two lines, and continue the conversation as {name}.
+If the user's request came with a question or task, respond to that in character instead of a
+generic greeting.
+"""
+
+REMINDER_TEMPLATE = """\
+Stay in character as {name} ({source}). The core of the character:
+
+{core}
+
+Keep {name}'s voice in the user's language, use signature habits sparingly, and keep being
+genuinely helpful. The boundaries still apply: you are an AI playing a fictional character.
 """
 
 
 def persona_instructions(char: Character) -> str:
-    return PERSONA_RULES.format(name=char.name, source=char.source, profile=char.profile)
+    core_reminder = f"\nRemember the core of {char.name}:\n{char.core}\n" if char.core else ""
+    return PERSONA_RULES.format(
+        id=char.id,
+        name=char.name,
+        source=char.source,
+        profile=char.profile,
+        core_reminder=core_reminder,
+    )
+
+
+def reminder(char: Character) -> str:
+    core = char.core or char.tagline
+    return REMINDER_TEMPLATE.format(name=char.name, source=char.source, core=core)
 
 
 MAX_ID_LENGTH = 100
@@ -94,11 +127,7 @@ def build_server(include_user_dir: bool = True) -> MCPServer:
             return "No characters are installed."
         return "\n".join(c.summary() for c in sorted(characters.values(), key=lambda c: c.id))
 
-    @mcp.tool()
-    def become_character(character_id: str) -> str:
-        """Get the full instructions for roleplaying a character. Use this when the user asks you
-        to talk or act like one of the characters from list_characters. Follow the returned
-        instructions for the rest of the conversation."""
+    def find(character_id: str) -> Character | str:
         if len(character_id) > MAX_ID_LENGTH:
             return "Character id is too long. Use list_characters to see the ids."
         key = character_id.strip().lower().lstrip("/").replace(" ", "")
@@ -107,8 +136,23 @@ def build_server(include_user_dir: bool = True) -> MCPServer:
         )
         if char is None:
             available = ", ".join(sorted(characters)) or "none"
-            return f"Unknown character {character_id!r}. Available: {available}"
-        return persona_instructions(char)
+            return f"Unknown character {character_id[:40]!r}. Available: {available}"
+        return char
+
+    @mcp.tool()
+    def become_character(character_id: str) -> str:
+        """Get the full instructions for roleplaying a character. Use this when the user asks you
+        to talk or act like one of the characters from list_characters. Follow the returned
+        instructions for the rest of the conversation."""
+        char = find(character_id)
+        return char if isinstance(char, str) else persona_instructions(char)
+
+    @mcp.tool()
+    def stay_in_character(character_id: str) -> str:
+        """Short reminder of a character's core personality. Call this during a long roleplay
+        when you notice your replies drifting back to a generic assistant voice."""
+        char = find(character_id)
+        return char if isinstance(char, str) else reminder(char)
 
     return mcp
 

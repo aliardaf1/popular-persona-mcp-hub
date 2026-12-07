@@ -25,6 +25,7 @@ from pathlib import Path
 BUNDLED_DIR = Path(__file__).parent / "data"
 USER_DIR_ENV = "PERSONA_HUB_DIR"
 
+_COMMENT_RE = re.compile(r"<!--.*?-->", re.DOTALL)
 _ID_RE = re.compile(r"^[a-z0-9][a-z0-9_-]{0,63}$")
 REQUIRED_FIELDS = ("id", "name", "source")
 
@@ -42,6 +43,7 @@ class Character:
     tags: tuple[str, ...]
     profile: str
     path: Path = field(compare=False)
+    core: str = ""
 
     def summary(self) -> str:
         return f"{self.id}: {self.name} ({self.source}) - {self.tagline}"
@@ -73,7 +75,8 @@ def parse_character(text: str, path: Path) -> Character:
         raise CharacterError(
             f"{path.name}: id {meta['id']!r} must be lowercase letters, digits, '-' or '_'"
         )
-    profile = body.strip()
+    profile = _COMMENT_RE.sub("", body).strip()
+    profile = re.sub(r"\n{3,}", "\n\n", profile)
     if not profile:
         raise CharacterError(f"{path.name}: the profile body is empty")
 
@@ -86,7 +89,16 @@ def parse_character(text: str, path: Path) -> Character:
         tags=tags,
         profile=profile,
         path=path,
+        core=section(profile, "Core"),
     )
+
+
+def section(markdown: str, heading: str) -> str:
+    """Text of a '## heading' section, up to the next '## ' heading."""
+    match = re.search(
+        rf"^##\s+{re.escape(heading)}\s*$(.*?)(?=^##\s|\Z)", markdown, re.MULTILINE | re.DOTALL
+    )
+    return match.group(1).strip() if match else ""
 
 
 def character_dirs() -> list[Path]:
