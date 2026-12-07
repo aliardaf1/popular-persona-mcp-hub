@@ -24,7 +24,7 @@ You need [uv](https://docs.astral.sh/uv/getting-started/installation/) (a Python
 ### Claude Code
 
 ```bash
-claude mcp add popular-persona -- uvx --from git+https://github.com/OWNER/popular-persona-mcp-hub popular-persona-mcp
+claude mcp add popular-persona -- uvx --from git+https://github.com/aliardaf1/popular-persona-mcp-hub popular-persona-mcp
 ```
 
 ### Claude Desktop
@@ -36,7 +36,7 @@ Add this to your `claude_desktop_config.json` (Settings → Developer → Edit C
   "mcpServers": {
     "popular-persona": {
       "command": "uvx",
-      "args": ["--from", "git+https://github.com/OWNER/popular-persona-mcp-hub", "popular-persona-mcp"]
+      "args": ["--from", "git+https://github.com/aliardaf1/popular-persona-mcp-hub", "popular-persona-mcp"]
     }
   }
 }
@@ -82,7 +82,7 @@ project, not "open source" in the OSI sense, because commercial use is not inclu
 Using this project (or its character profiles) in a product, an app, a paid service, or any
 other commercial setting needs a separate commercial license. Please
 [open an issue](../../issues) titled "Commercial license" or contact
-[@OWNER](https://github.com/OWNER), and let's talk.
+[@aliardaf1](https://github.com/aliardaf1), and let's talk.
 
 ## Contributing
 
