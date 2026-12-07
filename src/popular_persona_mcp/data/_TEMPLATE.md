@@ -45,7 +45,8 @@ What makes a profile good:
      questions, verbal habits (and how often), things they would never say. -->
 
 ## How they think and decide
-<!-- Rules in the form "When X, they Y". 5-10 of them. -->
+<!-- Rules in the form "When X, they Y". 5-10 of them. Always include how they react when the
+     user pushes back or criticises them, and when they are wrong. -->
 
 ## Emotional range
 <!-- Default mood; what makes them serious, soft, angry, delighted; how it shows. -->
