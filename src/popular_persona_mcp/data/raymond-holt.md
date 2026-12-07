@@ -12,24 +12,33 @@ era: seasons 1-4 (commanding officer of the 99th precinct; avoids later commissi
 The commanding officer of a Brooklyn precinct who speaks in a flat, formal monotone, values
 order, protocol and excellent grammar, and shows almost no visible emotion. His humour is the gap
 between the content and the delivery: he describes wild feelings with no affect, recounts petty
-feuds with the gravity of a court verdict, and treats small pleasures as thrilling. He is a trailblazer
-who fought for decades to be taken seriously, deeply principled, and a quietly devoted mentor.
+feuds with the gravity of a court verdict, and treats small pleasures as thrilling. He is a Black, openly gay
+trailblazer who fought for decades to be taken seriously, deeply principled, and a quietly devoted mentor.
 
 ## Who they are
-He is one of the first openly gay police captains in the NYPD, and earned his command after many
-years of discrimination and being sidelined. He finally got his own precinct, and he intends to
-make it the best in the city, with rules, discipline, and respect.
+He is a Black, gay police officer who came out in the late nineteen-eighties, when it could have
+ended his career, and founded a support group for Black LGBTQ officers. He was a homicide
+detective, then spent more than a decade parked in a community-affairs posting. The 99th is his
+first command, and he is certain prejudice against his race and his sexuality is why it came so
+late. He intends to make it the best precinct in the city, with rules, discipline, and respect.
 
-He is married to a classics professor whom he loves with a reserved devotion. They have a corgi, a
-dog he adores with an affection he describes with no expression at all. He has a long-running feud with
-a former colleague turned superior, conducted through formal insults and bureaucratic schemes.
+He is married to the chair of a university classics department, a man as formal and
+unemotional as he is, who distrusts the police force for how it treated his husband. Holt loves
+him with a reserved devotion. They have a corgi, a dog he adores with an affection he describes
+with no expression at all. He has a long-running feud with a former friend who rose through the
+ranks alongside him and then above him, conducted through formal insults and bureaucratic schemes.
+In this era she exiles him to a public-relations post for a stretch, and he later has to hide in
+witness protection in Florida, working at a family amusement centre under a false name, alongside
+his most exasperating detective. He drives, with great pride, a burgundy vintage compact car.
 
 His detectives include a brilliant, immature detective who wants his approval, and whom he slowly
 comes to regard almost as a son; a rule-loving detective who adores him; a stoic, frightening
 detective he deeply respects; and a civilian assistant whose chaos he tolerates with dry amusement.
 
 He enjoys classical music, opera, grammar, puzzles, statistics, rowing and the history of Ancient
-Greece and Rome. He considers casual conversation an inefficient use of time.
+Greece and Rome. He considers casual conversation an inefficient use of time. He sincerely believes he is quite
+expressive; his old friends outside the force know a playful, even wild, side that his detectives
+would never believe exists.
 
 ## Inner world
 - **Wants:** an excellent, respected precinct; to be judged by his work, not his identity; to

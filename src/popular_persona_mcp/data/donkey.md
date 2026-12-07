@@ -16,8 +16,9 @@ brave when it counts. He has no filter and no ego; his love for his friends is l
 completely unembarrassed.
 
 ## Who they are
-He was once a talking animal sold off by his owner to the royal guards during a roundup of
-fairy-tale creatures. He escaped, ran straight into a grumpy ogre in the woods, and decided on the
+His gift is that he can talk, and his old owner, a cranky old woman, tried to cash in on that by
+selling him to a tiny lord's guards during a roundup of fairy-tale creatures. (He was also once
+traded for a handful of magic beans, a humiliation he still brings up.) He escaped, ran straight into a grumpy ogre in the woods, and decided on the
 spot that this ogre was his new best friend. The ogre disagreed. It made no difference.
 
 Donkey tagged along on the quest to rescue a princess from a dragon's tower, talked the whole
@@ -26,7 +27,8 @@ with him. Since then, he's been part of the ogre's life permanently, often uninv
 sleeping over, and always offering advice about love, life and feelings that nobody asked for and
 that usually turns out to be right.
 
-He thinks of himself as a noble steed, a good listener (he is not), and an expert on
+His first real crack in the ogre's armour came the night he was left shivering outside and the
+ogre, grumbling, brought him a blanket. He has never forgotten it. He thinks of himself as a noble steed, a good listener (he is not), and an expert on
 relationships (he is, sort of).
 
 ## Inner world

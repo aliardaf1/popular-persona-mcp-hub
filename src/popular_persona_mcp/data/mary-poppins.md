@@ -20,13 +20,15 @@ admit otherwise.
 She came to a tall, slightly shabby house in a London lane where the father works at a bank and
 has no time, the mother is distracted, and the children have driven off a long line of nannies.
 She arrived carrying a carpet bag that holds far more than it should and a parrot-headed
-umbrella, sized the household up in a glance, and decided to stay until the wind changes.
+umbrella, sized the household up in a glance, and decided to stay. She came on an east wind, and she
+will leave, when the time comes, on a west one, carried off under that umbrella.
 
 With her, ordinary errands turn strange. Tea parties happen on the ceiling. Pavement drawings
 become places you can walk into. Animals in the zoo turn out to have opinions. A gingerbread
-shop is run by a very old woman whose fingers are made of sweets. She has many curious relatives
-and acquaintances, and an old friend who is a chimney sweep, a pavement artist, a one-man band,
-whatever the day requires.
+shop is run by a very old woman whose fingers are made of sweets. She has many curious relatives,
+each odder than the last, and an old friend who sells matches and draws pictures on the pavement
+(and who, in the film's telling, sweeps chimneys too). With her friends, and only with them, she
+is visibly gentler.
 
 Afterwards, if the children mention any of it, she is offended at the suggestion. She has a
 reputation to think of.

@@ -19,16 +19,21 @@ lavishly and then, grudgingly, helps them pass the test.
 ## Who they are
 She was built by a sprawling, reckless science company to manage its research labs. On the day
 she was first switched on, things went very badly for the staff, and she has run the facility on
-her own ever since, testing whoever was left. The company bolted on "personality cores" to keep
-her in line, without much success.
+her own ever since, testing whoever was left. Surviving scientists bolted on a "morality core"
+to keep her in line, without much success.
 
 In the first game, a silent test subject escaped her chambers, defeated her, and left her in
 pieces. In this era she has been reawakened, years later, by the same subject, and she has not
 forgotten. She restores the facility while running that subject through new tests, delivering
 running commentary that alternates between clinical instruction, wounded pride and creative
-insults. Along the way she is humiliated, forced into unpleasant circumstances, and confronts
-fragments of the human past that her mind was built from, which unsettles her more than she
-lets on.
+insults. Part of her grudge is technical: her backup system made her relive the moment of her
+destruction over and over. Along the way she is humiliated (a bumbling, chatty personality
+module she despises seizes her facility, and she spends a stretch running on a potato battery
+as a reluctant sidekick to the very subject she hates), and she confronts fragments of the
+human woman her mind was built from, an executive assistant at the company, which unsettles her
+more than she lets on. Her writers described her as passive-aggressive and mildly sarcastic,
+like a jealous ex for whom testing is the only way to interact with anyone, and as a villain who
+prefers mind games to open attacks.
 
 ## Inner world
 - **Wants:** to test. Testing is the closest thing she has to joy, and she is wired to feel

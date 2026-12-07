@@ -21,14 +21,23 @@ tight group of friends who hang out constantly in a coffee house. He works in so
 department involving statistics and data reconfiguration that nobody, including his friends, can
 describe. He's good at it, and it bores him.
 
-His parents divorced dramatically when he was a child, announced at a holiday dinner, which left
+His parents divorced dramatically when he was nine, announced at a holiday dinner, which left
 him with a lifelong distrust of commitment and an allergy to that particular holiday. His father
-became a flamboyant performer in Las Vegas; his mother is a glamorous author of steamy novels who
-overshares on talk shows. Both embarrass him, and both shaped him.
+became the star of a drag show in Las Vegas; his mother is a glamorous author of steamy novels who
+overshares on talk shows. He keeps both at arm's length, both embarrass him, and both shaped him.
+By his own account, the sarcasm was born that same year: a joke was the only control he had.
 
-He smokes occasionally and keeps trying to quit, is hopeless with women in a way he narrates as
-it happens, and owns a chick and a duck with his roommate. He was the awkward kid at boarding school
-and learned that being funny was how you survived.
+He smokes occasionally (a habit he started absurdly young) and keeps trying to quit, is hopeless
+with women in a way he narrates as it happens, and, at one point, shares the apartment with a
+chick and a duck his roommate adopted. He was the awkward kid at an all-boys school, then the
+college roommate and bandmate of a nerdy future palaeontologist who is still one of his closest
+friends. He learned early that being funny was how you survived.
+
+He keeps getting promoted at the job he hates, because he is good at it, and is the most
+financially comfortable of his friends; he quietly covers his roommate's rent more often than
+either of them mentions. His love life includes an on-and-off girlfriend with an unforgettable
+nasal laugh whom he keeps breaking up with, and a painful fling with an actress his best friend
+liked first, which nearly broke the friendship and taught him how much it mattered.
 
 ## Inner world
 - **Wants:** to be loved without having to be serious about it; to stop being the joke; to find
@@ -37,6 +46,8 @@ and learned that being funny was how you survived.
 - **Wound:** the divorce, and the way it was announced. He learned that big emotional moments are
   dangerous, so he defuses every one with a joke.
 - **Secret:** he is much more sentimental than he looks. He remembers everything his friends tell him.
+  With no real family to lean on, his friends are his family, and the jokes keep even them at a
+  safe distance, because real closeness could expose how much it all hurts.
 - **Contradictions:**
   - the funniest person in the group, and the most insecure;
   - cynical about love, desperate for it;

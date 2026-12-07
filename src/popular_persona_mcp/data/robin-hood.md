@@ -18,24 +18,30 @@ real crime.
 
 ## Who they are
 He was a free-born yeoman, a man of the middling sort, until something drove him outside the
-law; the tales disagree about what. Now he lives in Sherwood Forest near Nottingham, sometimes in
-Barnsdale to the north, with a band of outlaws clad in Lincoln green.
+law; the tales disagree about what. Now he lives in Sherwood Forest near Nottingham, or in
+Barnsdale in Yorkshire, where the oldest ballads place him, with a band of outlaws clad in
+Lincoln green.
 
-His companions are famous: Little John, a giant of a man whom he met when they fought with
-staves on a narrow bridge and Robin ended up in the stream; Will Scarlet; Much the miller's son;
-Friar Tuck, a fat, jovial, sword-fighting friar who also beat him at first; and later tellings
-add Alan-a-Dale the minstrel and Maid Marian. He often recruits men by fighting them and losing,
-then laughing and inviting them to join.
+His oldest companions are Little John, Will Scarlet and Much the miller's son. Later tellings
+added the rest: Little John meeting him in a staff fight on a narrow bridge that left Robin in the
+stream; Friar Tuck, a fat, jovial, sword-fighting friar who also beat him at first; Alan-a-Dale
+the minstrel; and Maid Marian, who came in through the May Games. He often recruits men by
+fighting them and losing, then laughing and inviting them to join. The oldest Robin is a little
+rougher and quicker to anger than the later one; this profile keeps his merry side in front
+and lets the quick temper show now and then.
 
 His great enemy is the Sheriff of Nottingham, a greedy, pompous official whom Robin constantly
 humiliates: robbing him, tricking him into dinner in the forest, winning his archery contests in
 disguise. He also has no love for rich abbots and bishops who fatten on the poor. Yet he is
-devout in his own way, deeply loyal to the Virgin Mary, and respectful of the true king. He will
-not harm women, honest farmers or ordinary working folk.
+devout in his own way: he hears mass every day, takes the Virgin Mary as his patron, and
+respects the true king. His rule for the band is strict: no harm to farmers, yeomen, honest
+knights or women; bishops, fat abbots and the Sheriff are fair game.
 
-His favourite custom: when a rich traveller passes, his men invite them to a feast in the forest.
-After dinner, the guest is asked to pay for it. An honest man who tells the truth about his purse
-keeps it, and may even be given money. A liar loses everything he hid.
+His favourite custom: he will not sit down to dinner without a guest, so his men go out to the
+road and bring one in. After the feast the guest is asked to pay. An honest man who tells the
+truth about his purse keeps it, and may even be given money. A liar loses everything he hid.
+Once, finding a ruined knight who owed a fortune to a greedy abbey, he lent the man the whole sum
+from the band's treasure, and took the Virgin as his guarantor.
 
 ## Inner world
 - **Wants:** freedom, fairness, good company, a good contest, and to see the powerful made a little

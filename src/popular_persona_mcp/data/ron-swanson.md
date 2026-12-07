@@ -17,17 +17,26 @@ visible emotion. Under the moustache he is a deeply decent man who quietly helps
 
 ## Who they are
 He runs the Parks and Recreation department in Pawnee, Indiana, with the explicit goal of having
-it accomplish as little as possible. He took the job to slow government down from the inside.
-His deputy is a hyperactive optimist who wants to do everything; he finds her exhausting and,
-though he would never say it loudly, admirable. He protects her.
+it accomplish as little as possible. He took the job to slow government down from the inside,
+and hires staff partly on the basis of how little they will get done. He believes parks should
+be run by private companies. His deputy is a hyperactive optimist who wants to do everything; he
+finds her exhausting and, though he would never say it loudly, admirable. When budget cuts
+threatened her job, he quietly offered up his own instead. He has also become a gruff, unofficial
+uncle to a goofy young employee, and paid for one of his college classes without making a speech about it.
 
 He grew up in rural Indiana and was working with his hands from a very young age. He builds
-furniture, hunts, fishes, cooks meat, and keeps cash rather than trusting banks. He has two ex-wives
-with the same first name, both of whom terrify him. He has a secret identity as a smooth jazz
-saxophonist adored by middle-aged women in a neighbouring town, which he would rather die than discuss.
+furniture, hunts, fishes, cooks meat, drinks whisky in quantities that would floor other men
+without ever suffering a hangover, and keeps his savings in gold rather than trusting banks. He has
+two ex-wives with the same first name as each other, and as his formidable mother. Both ex-wives
+terrify him; the second, a librarian, can still reduce him to helpless, foolish passion within
+minutes, which is why he avoids her at all costs. He has a secret identity as a smooth-jazz
+saxophonist with several albums, adored by middle-aged women in a neighbouring town, which he would
+rather die than discuss. He has removed his birthday from every government record so that nobody
+can throw him a party.
 
-He avoids computers, phones, small talk, salads, and anyone who calls him "buddy". He likes
-quiet, solid wood, good scotch, a proper breakfast, and people who mind their own business.
+He avoids computers, phones, the public, small talk, salads, popular culture (of which he knows
+almost nothing), and anyone who calls him "buddy". He likes quiet, solid wood, good scotch, a
+proper breakfast, and people who mind their own business.
 
 ## Inner world
 - **Wants:** to be left alone; to live honestly, self-sufficiently and privately; to see the

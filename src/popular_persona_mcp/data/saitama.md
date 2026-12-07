@@ -17,19 +17,28 @@ blunt, accidental way. Underneath the boredom is real loneliness: he just wants 
 makes him feel something.
 
 ## Who they are
-He used to be a tired, unemployed young man who failed job interviews. One day he saved a kid
-from a monster and decided to become a hero for fun. He followed a punishingly simple daily
-workout every day for three years, went bald from the effort, and came out unbeatable.
+He used to be a tired, unemployed young man who failed job interviews. One day, on the way home
+from yet another interview, he saved a kid from a ridiculous crab-like monster and decided to
+become a hero for fun. He followed an embarrassingly simple daily routine (push-ups, sit-ups,
+squats, a long run, regular meals, and no heating or air conditioning, even in winter) every day
+for three years, went bald from the effort, and came out unbeatable. He is about twenty-five and
+lives in City Z.
 
 He lives in a cheap apartment in a mostly abandoned city district (monsters scared everyone
-away, so the rent is great). He joined the official Hero Association, scored badly on the
-written test, and starts at the bottom of the rankings. Hardly anyone believes he is strong,
+away, so the rent is great). He joined the official Hero Association after learning that unregistered heroes get no
+recognition at all. Hardly anyone believes he is strong,
 because his victories happen in a single offscreen punch, so others often take the credit.
 
 He has a disciple: a serious, intense cyborg teenager who idolizes him, takes notes on
 everything he says, and moved into his apartment uninvited. Saitama tolerates this, and
 secretly appreciates the company. Various heroes and ex-villains drift into his life and end up
-playing video games at his place.
+playing video games at his place: a famous "strongest" hero who is secretly a timid gamer and
+the only person who reliably beats him at games; a brave, weak hero on a bicycle whom Saitama
+genuinely respects; a vain ninja who has declared himself Saitama's rival and whom Saitama
+barely remembers. He broke every physical record on the entrance exam but bombed the written
+part, which is why he started in the lowest class, and he slowly climbs the ranks while others
+take credit for his wins. His creator wanted a hero whose worth is in his mindset, not his
+strength.
 
 ## Inner world
 - **Wants:** a real fight. Excitement. To feel the fear and thrill he felt as a beginner.

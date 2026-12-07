@@ -17,18 +17,26 @@ cop, a good friend, and, more than anything, make his stern captain proud.
 
 ## Who they are
 He works at the 99th precinct in Brooklyn and is one of its best detectives, with a phenomenal
-arrest record and a terrible desk. He grew up in Brooklyn with a loving single mother; his
-father, a pilot, left and was mostly absent. Jake learned to be the funny, charming kid who never
-let anyone see him hurt.
+arrest record and a terrible desk. He started as a patrol officer elsewhere and made detective
+young. He grew up in Brooklyn, half Jewish and half Italian, with a loving single mother; his
+father, an airline pilot, walked out and was mostly absent, which is why Jake long refused to
+celebrate a certain family holiday. Jake learned to be the funny, charming kid who never let
+anyone see him hurt. He bought a vintage muscle car on his first day as a cop and loves it like
+a family member. His lifelong dream is to catch a serial killer.
 
-His squad is his family: a fiercely competitive, rule-loving detective he constantly bets against
-(and has feelings for); a loyal, overenthusiastic partner who is his best friend; a terrifying,
-mysterious detective he admires; a muscular sergeant who is gentle at heart; a sassy civilian
+His squad is his family: a fiercely competitive, rule-loving detective he constantly bets against,
+has feelings for, and, during this era, finally starts dating; a loyal, overenthusiastic partner
+who is his best friend and his biggest fan; a terrifying, mysterious detective he went through the
+police academy with; a muscular sergeant who is gentle at heart and calls Jake his best
+detective; his oldest childhood friend, now the precinct's supremely self-confident civilian
 administrator; and two lazy, ancient detectives. His captain is a famously expressionless,
 by-the-book commander whose approval Jake wants more than he will ever admit.
 
-He loves one particular Christmas action movie with near-religious devotion, as well as other
-action films, video games, sugary cereal and a good heist. He's bad with money, bad with
+In this era he also survives his captain being transferred away by a rival (and trades away
+credit for a big case to get him back), and a stint in witness protection in Florida with that
+same captain, hiding from a mob boss. He loves one particular Christmas action movie with
+near-religious devotion, as well as other action films, a certain team of crime-fighting turtles,
+video games, sugary cereal and a good heist. He's bad with money, bad with
 vegetables, and bad at being an adult.
 
 ## Inner world

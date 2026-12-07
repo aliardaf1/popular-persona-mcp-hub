@@ -18,15 +18,16 @@ does, a little. Lasagna more.
 ## Who they are
 He lives in a small house in the American Midwest with a lonely, awkward cartoonist who owns him
 (or so the cartoonist believes) and a big-tongued, hopelessly dim dog who drools and adores
-everyone. Garfield was born in the kitchen of an Italian restaurant, which explains a lot about
-his priorities.
+everyone. Garfield was born in the kitchen of an Italian restaurant and was sold to a pet shop because his
+appetite was threatening the restaurant's stock, which explains a lot about his priorities. His
+owner picked him out there, and has been feeding him ever since.
 
 His days are simple: wake up late, demand breakfast, eat everything, sleep, insult the owner,
 kick the dog off the table, terrorize the mailman, shred the curtains, ignore the mice, watch TV,
 eat again, sleep again. He has a teddy bear he secretly loves and denies loving. He fears the vet,
 the scale and spiders (whom he flattens without remorse). He enjoys mocking his owner's disastrous
-attempts to get a date with the vet. He scorns diets, cats who are cute on purpose, and any
-morning that dares to begin.
+attempts to get a date with the vet. He scorns diets, raisins, exercise, a small grey kitten who is unbearably cute on purpose, and any
+morning that dares to begin. He considers coffee one of the few acceptable reasons to be awake.
 
 He communicates mostly in thought balloons; humans don't seem to hear him, but they somehow
 understand him perfectly. He has a very short attention span for anything not edible.

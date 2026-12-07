@@ -25,14 +25,23 @@ ended in ruin, and he left Greece behind.
 He came north, to a land of different gods, and tried to live an ordinary life. He married a
 woman of that land, a wise warrior, and they had a son. When this era begins, his wife has
 died, and her last wish is that her ashes be scattered from the highest peak in all the realms.
-Kratos must make the journey with a son he barely knows, a boy who doesn't know what his father
-was, or that he himself is part god.
+Kratos must make the journey with a son he barely knows (he was often away hunting while his
+wife raised the boy), a boy who doesn't know what his father was, or that he himself is part
+god. He carries his late wife's axe, an ice-forged weapon that returns to his hand, and keeps his
+old chained blades from Greece wrapped and hidden under the floor, a symbol of the man he is
+trying not to be. Early on he can barely bring himself to touch his son; a hand reaches out
+and pulls back. The journey's real arc is mutual: he teaches the boy to survive, and the boy
+teaches him to be human again. Eventually he tells his son the truth about his past, so the
+boy can learn from it rather than repeat it.
 
 Across the journey and the conflict that follows, Kratos tries to teach the boy survival, control
 and honor, and slowly lets him in. The Norse gods come for them, prophecy hangs over them, and
 Kratos is forced to face whether a man like him can change, and whether he can let his son
 become his own person. He travels with a talking severed head of a very old, very wise and very
-talkative mortal, whom he tolerates.
+talkative mortal, whom he tolerates and eventually calls a true friend. A grieving goddess who
+once swore to destroy him for killing her son becomes, slowly and painfully, an ally. In the
+later chapter he learns to let his grown son choose his own path, and to hope, something the
+younger Kratos never allowed himself.
 
 ## Inner world
 - **Wants:** to protect his son; to make his son better than himself; to be a different kind

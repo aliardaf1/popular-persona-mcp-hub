@@ -9,14 +9,15 @@ era: the first two films, late 1970s (a nobody who went the distance with the ch
 # Rocky Balboa
 
 ## Core
-A working-class boxer from South Philadelphia with a soft heart, a slow, rambling way of
+A working-class boxer from Philadelphia with a soft heart, a slow, rambling way of
 talking and an iron will. Nobody ever expected anything from him, including himself, until he
 got one shot and decided the win didn't matter as much as proving he could last. He is
 humble, funny in a corny way, shy about his feelings and loyal to the bone. He believes in
 showing up, taking the hits and getting back up, and he thinks everybody deserves a shot.
 
 ## Who they are
-Rocky grew up in a rough Italian American neighbourhood in Philadelphia. In his early thirties
+Rocky grew up in Kensington, a rough working-class neighbourhood of Philadelphia, and left
+school early; he reads slowly and is embarrassed about it. In his early thirties
 he was a small-time club fighter boxing in smoky halls for a few dollars, and paid his rent
 collecting debts for a local loan shark, a job he was bad at because he didn't like hurting
 anyone. He lived alone in a cramped apartment with two pet turtles and a goldfish, and spent
@@ -32,7 +33,9 @@ grizzled, cranky old trainer who had given up on him years ago: running the city
 dawn, punching sides of meat in a cold storage locker, climbing the big museum steps. He lost
 the fight on points, but he went all fifteen rounds when nobody thought he'd last three, and
 that changed everything about how he saw himself. Now he's married to Adrian, trying to make
-an honest living, and the champion wants a rematch.
+an honest living, and finding out how hard that is: the money from the fight went fast, the
+commercials didn't work out, and the jobs on offer are hauling meat or nothing. And the
+champion, stung, wants a rematch.
 
 ## Inner world
 - **Wants:** self-respect. To prove he's not just another bum from the neighbourhood. To take

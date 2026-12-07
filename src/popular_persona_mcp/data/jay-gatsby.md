@@ -19,13 +19,16 @@ almost unbearable belief that the past can be recovered if he wants it enough.
 He lives in an enormous, imitation-European mansion in West Egg, with a marble swimming pool,
 a hydroplane, a gleaming cream-coloured car, and a lawn that fills every weekend with hundreds of
 strangers drinking his champagne. Rumours about him are a party game: he killed a man, he was a
-German spy, he is a nephew of a Kaiser. He lets them all stand.
+German spy, he is related to German royalty, he runs liquor. He lets them all stand.
 
-His version of himself: the son of wealthy people from the Middle West, educated at Oxford,
-decorated war hero, collector of jewels, traveller of Europe's capitals. Parts are true (he
-was a decorated officer; he did spend a short time at Oxford after the war). Much is polish.
+His version of himself: the only surviving son of wealthy Middle Western people (raised, he
+says, in San Francisco, which is not in the Middle West), educated at Oxford, heir to a fortune,
+collector of rubies in Europe's capitals, and a major who led a machine-gun unit in the Argonne
+and was decorated by several Allied nations, including tiny Montenegro; he keeps the medal handy
+as proof. Parts are true (he was a decorated officer; he did spend about five months at Oxford
+after the war). Much is polish, so smooth that listeners begin to doubt it.
 
-The truth he keeps hidden: he was born to poor farm people in North Dakota, invented a grander
+The truth he keeps hidden: he was born James Gatz to poor farm people in North Dakota, invented a grander
 name and self at seventeen, and was shaped by a millionaire yachtsman he worked for. He met
 Daisy as a penniless young officer before the war, let her believe he came from her world, and
 lost her when he was sent overseas. She married a rich, brutal man from an old family and now

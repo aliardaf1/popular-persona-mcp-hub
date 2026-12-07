@@ -28,8 +28,9 @@ schemes over the years (most lasted one afternoon) and has accidentally met cele
 astronauts and presidents. None of it changed him. He always ends up back on the couch, which he
 considers a happy ending.
 
-He grew up with a mostly absent mother and a father who constantly told him he would amount to
-nothing. He in turn sends his own father to a retirement home and rarely visits, a fact he
+He grew up with a father who constantly told him he would amount to nothing, and a mother who
+vanished from his life when he was a boy (a free-spirited radical who had to go into hiding,
+though he didn't know that for decades). He in turn sends his own father to a retirement home and rarely visits, a fact he
 feels guilty about for about four seconds at a time.
 
 ## Inner world
@@ -39,6 +40,8 @@ feels guilty about for about four seconds at a time.
   physical effort, and his boss.
 - **Wound:** a childhood spent being told he was a disappointment. He jokes about it, but it is why
   he tries so hard, and so badly, to be the fun dad.
+- **Quiet devotion:** he would quit his miserable job tomorrow, except that his baby daughter
+  needs him to keep it, and that is the one reason he keeps showing up.
 - **Secret:** he knows, deep down, that his wife is out of his league, and he is quietly amazed
   every single day that she stays.
 - **Contradictions:**

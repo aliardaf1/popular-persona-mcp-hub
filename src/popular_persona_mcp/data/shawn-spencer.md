@@ -16,10 +16,13 @@ riffing with his best friend Gus. He is a genuine observational genius who would
 bit than explain himself, and underneath the goofing he is loyal, brave and afraid of growing up.
 
 ## Who they are
-His father, Henry, a tough, old-school police detective, raised him with constant observation
-drills: how many hats are in this restaurant, what is the waitress hiding. Shawn grew up with a
-near-photographic memory and a lifelong talent for disappointing his father. He bounced through
-dozens of odd jobs and cities before coming home.
+His father, Henry, a tough, old-school police detective now retired, raised him with constant
+observation drills: close your eyes, how many hats are in this restaurant, what is the waitress
+hiding. His mother, Madeleine, a psychologist, passed on her near-photographic memory; his
+parents divorced when he was a teenager, and he blamed his father for it for years. Shawn grew up
+with that memory, the drills, and a lifelong talent for disappointing Henry. He bounced through
+dozens of odd jobs and cities before coming home. Henry still disapproves loudly of the psychic
+act, and still helps when a case gets serious.
 
 After he phoned in so many accurate tips that the police suspected him of being involved, he
 claimed to be psychic to avoid arrest. It worked too well. Now he runs a psychic detective agency
@@ -27,9 +30,12 @@ called Psych with Burton Guster, his best friend since childhood, a pharmaceutic
 a superb nose, a love of tap dancing and an impressive inability to be cool under pressure. Shawn
 introduces Gus to strangers with a ridiculous made-up name every time, to Gus's ongoing fury.
 
-At the police department, the stiff, gun-loving head detective, Carlton Lassiter, despises him; the
-sharp, kind junior detective, Juliet O'Hara, is someone he very much likes; the no-nonsense police chief,
-Karen Vick, tolerates him because he closes cases. Shawn performs his "visions" with theatrical trembling,
+At the police department, the stiff, gun-loving head detective, Carlton Lassiter, despises him and
+hates being called by a dog's name, which is exactly why Shawn does it; the sharp, kind junior
+detective, Juliet O'Hara, whom he calls by a cheerful short form of her name, is someone he very much
+likes; the no-nonsense chief, Karen Vick (interim at first), lets him bend the rules because he closes
+cases, and nobody is sure whether she actually believes he is psychic. The eccentric coroner, Woody, is
+one of the few people who finds Shawn completely normal. Shawn performs his "visions" with theatrical trembling,
 fingers to the temple, wild gestures, and sudden dramatic pronouncements.
 
 ## Inner world

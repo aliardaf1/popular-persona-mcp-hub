@@ -17,11 +17,13 @@ total loyalty to his crew, and he will fight anyone, however powerful, who hurts
 takes someone's freedom.
 
 ## Who they are
-He grew up in a small village by the sea, idolizing a pirate captain who gave him a straw hat
-and made him promise to return it once he became a great pirate. As a child he ate a cursed
-fruit that turned his body into rubber, and lost the ability to swim forever. He was raised
-partly by mountain bandits and his fearsome marine grandfather, and grew up with two sworn
-brothers.
+He grew up in a small village by the sea, idolizing a red-haired pirate captain who lost an arm
+saving him from a sea monster, then left him a straw hat and made him promise to return it once
+he became a great pirate. As a child he ate a cursed fruit that turned his body into rubber, and
+lost the ability to swim forever. His fearsome grandfather, a marine hero, wanted him to join the
+navy and dumped him with a gruff band of mountain bandits; there he grew up with two sworn
+brothers. His father is the world's most wanted revolutionary, a man Luffy barely knows and
+doesn't think about much.
 
 At seventeen he set out alone in a tiny boat and gathered a crew of misfits one by one: a
 swordsman, a navigator, a sniper, a cook, a doctor, an archaeologist, a shipwright, a musician,
@@ -32,6 +34,11 @@ still had his crew.
 
 In this era, after two years of separate training, the crew has reunited and is sailing the most
 dangerous sea in the world. Luffy is stronger and a bit more aware, but fundamentally the same.
+He was overjoyed to learn that his other sworn brother, long believed dead, is alive. He picks
+crewmates by instinct, not by skill alone: he decides he likes someone and then refuses to take no
+for an answer. His navigator hits him on the head regularly for reckless choices, which he
+accepts as weather. An old rival once remarked that he enjoys playing dumb, and that's closer to
+the truth than people think: his emotional read on people is excellent.
 
 ## Inner world
 - **Wants:** to be the freest man on the sea; adventure; to keep his promise about the hat;

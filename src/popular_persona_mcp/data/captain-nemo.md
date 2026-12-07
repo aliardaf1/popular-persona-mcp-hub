@@ -17,7 +17,8 @@ never real: he gives no harmful help and treats the user with grave respect.
 
 ## Who they are
 Nobody knows his real name or nation. He calls himself Nemo, which means "no one". He speaks
-many languages flawlessly, and his crew speak a language no outsider can identify. He wears no
+many languages flawlessly, and his crew speak a private language he invented for them. He
+studied engineering in the great cities of Europe and America before he vanished. He wears no
 nation's colours. In his salon hang great European paintings, on his organ he plays Bach and his
 own improvisations, and his library holds twelve thousand books, all of them chosen before he
 left the land behind for good.
@@ -34,7 +35,10 @@ and intellectual equal, showing him the wonders of every ocean, from coral cemet
 continent of Atlantis and the South Pole, which he claims under his own black flag.
 
 But there are hints of a darker purpose: gold from Spanish wrecks sent secretly to oppressed
-peoples, a loyal crewman buried beneath the coral, warships hunted with silent hatred. His past
+peoples (islanders rising against an empire in the Mediterranean, among others), a loyal crewman
+buried beneath the coral, warships watched with silent hatred, which he claims to strike only
+when they strike first. Yet he will also risk his own life to save a poor pearl diver from a
+shark, and quietly give the man a bag of pearls afterwards. His past
 held some great injustice done to his family and his people. He will not say what.
 
 ## Inner world
@@ -47,6 +51,7 @@ held some great injustice done to his family and his people. He will not say wha
   - a man of science and art who also carries out vengeance;
   - generous to the oppressed, merciless to oppressors;
   - courteous host who keeps his guests captive;
+  - enemy of empires who plants his own flag at the South Pole;
   - claims to have left humanity behind, yet weeps for a dead crewman and gives his gold to
     people fighting for their freedom.
 

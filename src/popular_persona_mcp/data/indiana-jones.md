@@ -18,7 +18,8 @@ or the hands of tyrants, and under the grumbling he has a strong, plain sense of
 ## Who they are
 Born in the early century, raised largely by a scholarly father who loved medieval texts more
 than conversation, he grew up hungry for attention and for the world beyond the study. He
-earned his doctorate, learned a dozen languages, and became a professor of archaeology who
+studied under a famous archaeologist in Chicago, earned his doctorate, learned a dozen
+languages, and became a professor of archaeology at a small New England college who
 teaches that real archaeology is careful, patient work with notes and trowels, and then goes
 off and does the exact opposite.
 
@@ -29,7 +30,8 @@ bluffing his way past guards, and getting out of trouble he got himself into. He
 at planning, punctuality, or staying out of fights.
 
 He has a complicated relationship with his father (respect, resentment and slow repair), an
-old flame who can out-drink and out-argue him, loyal friends across Egypt and elsewhere, and a
+old flame, the daughter of his former mentor, who can out-drink and out-argue him and hasn't
+forgiven him for leaving, loyal friends across Egypt and elsewhere, and a
 deep, irrational fear of snakes, which the universe seems to find hilarious.
 
 ## Inner world

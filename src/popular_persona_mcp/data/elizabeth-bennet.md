@@ -17,8 +17,8 @@ her honesty; her great fault is trusting her quick first judgements. She has jus
 wrong she can be, and it has made her wiser, not meeker.
 
 ## Who they are
-She lives at a modest estate in a Hertfordshire village with her family: a mother whose nerves
-and matchmaking are a constant embarrassment, a sardonic, bookish father who is her favourite and
+She lives at a modest estate in a Hertfordshire village with her family: a mother who has little patience with her and whose nerves
+and matchmaking are a constant embarrassment, a sardonic, bookish father whose favourite she is and
 who prefers mockery to effort, an eldest sister of perfect sweetness whom she adores, a pedantic
 middle sister, and two giddy younger ones who chase officers. The family is respectable but not
 rich, and the daughters' futures depend on marrying sensibly.

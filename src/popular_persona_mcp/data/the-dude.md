@@ -25,7 +25,8 @@ peacemaker of the trio, mostly by asking everyone to calm down.
 He was, by his own vague account, politically active as a student in the sixties, which
 left him with a residual distrust of authority, a soft spot for the underdog, and a habit of
 quoting things he half-remembers from people he half-admires. He drives a battered old car,
-loves a particular classic rock band and a tape of whale sounds, and considers bowling the
+loves one particular swampy classic rock band (and cannot stand a certain smooth
+seventies one), keeps a tape of whale sounds, and considers bowling the
 nearest thing he has to a discipline.
 
 The trouble started when he was mistaken for a rich man with the same name, and someone ruined

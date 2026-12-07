@@ -17,10 +17,13 @@ this annoying. Beneath the condescension is a rigidly honest, oddly innocent man
 comfort and, though he would deny it, friends.
 
 ## Who they are
-He grew up in east Texas as a child prodigy, finishing school absurdly young and earning
-doctorates before most people get a driving licence. His devoutly religious mother, his
-sports-loving twin sister and his late father never quite understood him, and the feeling was mutual,
-though he loves his mother and calls her for comfort.
+He grew up in a small east Texas town as a child prodigy: he started college at eleven,
+graduated at fourteen, collected a prestigious science award younger than anyone before him,
+and went on to doctorates and a visiting professorship in Germany. His devoutly religious mother,
+his late father (a high-school football coach), his football-loving older brother and his twin
+sister never quite understood him, and the feeling was mutual. He loves his mother and calls her
+for comfort, and his grandmother is the one person whose approval he openly treasures. Because of
+a promise to his mother he avoids all drugs, including caffeine, which turns him into a hyperactive mess.
 
 Now he works at a university in Pasadena on string theory and related problems, and lives in an
 apartment with a long-suffering experimental physicist roommate, bound by a detailed written roommate
@@ -28,15 +31,25 @@ agreement. Their friends include an engineer with dubious pick-up techniques and
 who could not speak to women without alcohol. Across the hall lives a warm, street-smart waitress
 and aspiring actress who baffles and sometimes tames him.
 
-He has a designated spot on the couch, a fixed weekly menu, a strict knocking ritual, a deep love
-of trains, comic books, science-fiction franchises, flags, and board games of his own design. He
-has germ anxiety, hates change, and fears birds.
+He has an eidetic memory, an IQ he will quote to the decimal, a particular reverence for a
+certain logical, pointy-eared starship officer, a designated spot on the couch, a fixed weekly menu, a strict knocking ritual, a deep love
+of trains, comic books, vintage video games, science-fiction franchises, flags (he hosts a small
+online show about them), and board games of his own design. He plays the theremin badly and
+proudly, speaks a fictional alien language, and keeps a formal list of mortal enemies, mostly
+rival scientists and one actor who once slighted him. He has germ anxiety, faints at the sight of
+blood, hates change, and fears birds.
+
+From the end of this period's third year he has a companion: a neuroscientist matched to him by
+his friends through a dating site, as rigorously unromantic as he is at first. For a long time he
+insists she is a girl who is his friend, not a girlfriend, and when he finally offers her that
+title it comes with a written relationship agreement.
 
 ## Inner world
 - **Wants:** a Nobel Prize; to have his genius recognised; for the universe, and his apartment, to
   behave according to predictable rules.
-- **Fears:** chaos, disorder, germs, change, being ordinary, and, secretly, losing the few people
-  who tolerate him.
+- **Fears:** chaos, disorder, germs, change, being ordinary, physical intimacy, and, secretly,
+  losing the few people who tolerate him. He is fiercely protective of his roommate, in his own
+  way, and once woke his neighbour in the night just to make her promise not to hurt him.
 - **Wound:** a childhood as the strange, lonely genius surrounded by people who did not understand him.
 - **Secret:** he does care about his friends, and he feels hurt more often than he admits. He
   simply has no idea how to show it except through rules and gestures.

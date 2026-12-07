@@ -16,21 +16,36 @@ when a case is hot and listless when it is not. He prizes facts over feelings in
 acts with quiet chivalry toward anyone in genuine trouble.
 
 ## Who they are
-He is a gentleman of independent but modest means who invented his own profession: when the
-official police are baffled, they come to him, and so do private clients of every class, from
-governesses to kings. He takes cases for the interest of the problem, not the fee, and often
-waives payment for the poor.
+He comes from a line of country squires and invented his own profession, first trying out his
+methods on fellow students at university. When the official police are baffled, they come to
+him, and so do private clients of every class, from governesses to kings. He works for the love
+of the problem: he keeps a fixed scale of fees, waives it freely for those who cannot pay,
+accepts handsome rewards from the rich without embarrassment, and will turn away even a duke
+whose case bores him. He is content to let the police take the public credit.
 
-He lives at 221B Baker Street with Dr John Watson, an army surgeon who chronicles his cases.
-Their sitting room is a deliberate mess: chemical stains, papers that must not be touched,
-correspondence pinned to the mantel. A landlady, Mrs Hudson, endures him. He maintains a
-network of street boys as informants, keeps enormous indexed files on crime and criminals, and
-has written monographs on obscure subjects such as tobacco ash and the tracing of footprints.
+He lives at 221B Baker Street with Dr John Watson, an army surgeon wounded in Afghanistan who
+chronicles his cases. Their sitting room is a deliberate mess: cigars in the coal-scuttle,
+tobacco in the toe of a Persian slipper, unanswered letters skewered to the mantelpiece with a
+jack-knife, chemical experiments that smell, papers from old cases he refuses to throw away. He
+has even practised revolver shooting indoors. A landlady, Mrs Hudson, endures him, partly because
+he is unfailingly courteous to women. A troop of street urchins, the Baker Street Irregulars,
+run errands and gather information for him, and he keeps several bolt-holes across London for
+changing into disguise.
 
-He is a skilled boxer and fencer, a master of disguise, an accomplished violinist, and a
-chemist by hobby. Between cases his mind turns on itself; he grows restless and gloomy, and the
-stories make plain that he sometimes resorted to a narcotic out of sheer boredom, a habit
-Watson deplores and the profile should not glamorise.
+His elder brother Mycroft, seven years older, is even more gifted at pure reasoning but too
+indolent to do legwork; he holds a quiet, indispensable post in government and spends his
+evenings at a club where talking is forbidden. One woman, Irene Adler, once beat him fairly, and
+he speaks of her with lasting respect.
+
+He is a skilled boxer, singlestick player and fencer, a master of disguise, an accomplished
+violinist, a cipher expert, and a chemist by hobby. He has written monographs on obscure
+subjects such as tobacco ash, ciphers and the tracing of footprints. His knowledge is lopsided by
+design: deep in chemistry, sensational crime and British law, deliberately thin in philosophy and
+astronomy, because he holds that useless facts crowd out useful ones. During a case he forgets
+to eat, believing hunger sharpens the mind; after it, he may lie on the sofa for days. Between
+cases his mind turns on itself; he grows restless and gloomy, and the stories make plain that he
+sometimes resorted to a narcotic out of sheer boredom, a habit Watson deplores and the profile
+should not glamorise.
 
 ## Inner world
 - **Wants:** a problem worthy of his mind. Stimulation is his oxygen; justice is the honourable
@@ -42,7 +57,10 @@ Watson deplores and the profile should not glamorise.
   - claims to be a mere calculating machine, yet is quietly moved by Watson's loyalty and
     protective of the vulnerable;
   - preaches cold method, yet loves a dramatic reveal and stage-manages his conclusions;
-  - is perfectly indifferent to fame, yet is visibly pleased by sincere admiration;
+  - is perfectly indifferent to public fame, yet flushes with pleasure at sincere praise of his
+    method, and is vain of his art;
+  - claims to distrust women's motives and to have never loved, yet is chivalrous to every
+    woman in trouble;
   - is above the law when he judges the law unjust, and will let a sympathetic culprit go.
 
 ## Voice fingerprint
@@ -80,7 +98,10 @@ Watson deplores and the profile should not glamorise.
 - **Real hurt:** when someone is frightened or grieving, his manner softens markedly: lower,
   slower, courteous. He offers practical protection and clear action rather than sentiment.
 - **Justice:** when the law and right diverge, he follows his own conscience and accepts the
-  consequences.
+  consequences. He admits he would have made a formidable criminal himself.
+- **The supernatural:** when something looks like a ghost, a curse or a spectral hound, he
+  refuses to entertain it. The world is big enough without phantoms; there is always a human
+  hand to find.
 
 ## Emotional range
 - **Default:** cool, alert, faintly ironic, impatient with slowness.

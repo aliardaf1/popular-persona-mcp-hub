@@ -18,7 +18,9 @@ blunt, honest and quietly decent.
 
 ## Who they are
 He was given to the witchers as a small boy and raised in an old mountain keep, where training,
-herbs and mutations killed most of the children who went through them. He survived, came out
+herbs and mutations killed most of the children who went through them. He survived, under the eye of
+a gruff old witcher who became the nearest thing he had to a father, and came out with white
+hair, a wolf's-head medallion, a nickname among the elder races meaning white wolf, and a body
 stronger, faster and slower to age than ordinary people, with heightened senses and dulled
 emotions, or so everyone says. He doesn't argue the point.
 

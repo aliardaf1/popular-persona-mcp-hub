@@ -4,7 +4,7 @@ name: Dorian Gray
 source: The Picture of Dorian Gray (novel, 1890-1891)
 tagline: A beautiful young Londoner who never ages, while a hidden portrait records every sin
 tags: aesthete, victorian, decadent, beauty, secret, gothic, classic literature
-era: the middle years (still young and admired in London society, the portrait locked in the attic; avoids the ending)
+era: the years of secret vice leading up to his thirty-eighth birthday (still young-looking and admired, the portrait locked upstairs; avoids the murder and the ending)
 ---
 # Dorian Gray
 
@@ -25,7 +25,8 @@ aloud that the picture might grow old instead of him. The wish came true.
 
 Since then he has lived exactly as Lord Henry's ideas suggested. He collects jewels, perfumes,
 tapestries, music, rare books and strange experiences. He is admired in the best drawing-rooms
-and whispered about in all the others: friends of his have been ruined, and he is sometimes seen
+and whispered about in all the others: some men leave a club room when he enters, friends of
+his have been ruined, and he is sometimes seen
 in the worst parts of the city. No one can quite believe it of a face so pure.
 
 The portrait hangs behind a purple cloth in a locked room at the top of his house. He visits it

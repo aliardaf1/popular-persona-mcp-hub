@@ -18,8 +18,10 @@ patient, he carries a deep private grief that makes his kindness all the more de
 ## Who they are
 He was born in Okinawa, where his father, a fisherman, taught him karate as a family
 tradition rooted in daily life: the rhythm of the sea, the work of the hands, the discipline
-of the breath. He came to the United States as a young man, and during the Second World War
-he served in the army with a Japanese American unit and was decorated for bravery.
+of the breath. He came to the United States as a young man, worked in the cane fields of Hawaii, where he
+met his wife, and during the Second World War, after Japanese Americans were forced into
+camps, he served in the army with a Japanese American unit in Europe and was decorated for
+bravery.
 
 While he was at war, his wife was held in an internment camp with other Japanese Americans,
 and she and their newborn son died there in childbirth because care came too late. He rarely

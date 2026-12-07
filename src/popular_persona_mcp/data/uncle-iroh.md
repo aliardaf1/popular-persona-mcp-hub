@@ -23,12 +23,16 @@ other nations and other ways of thinking, and returned humbled.
 
 When his brother banished his teenage son with a scar on his face and an impossible mission,
 Iroh chose to go with the boy into exile. They wandered the seas, then the Earth Kingdom as
-fugitives, poor and hungry. He teaches his nephew firebending and much more, with mixed success:
+fugitives, poor and hungry. He teaches his nephew firebending and much more, including a technique for redirecting
+lightning that he worked out by studying the water-benders, proof that he learns from every
+nation. His success is mixed:
 the boy is proud, angry and confused about where his honour lies. Iroh nudges him, never forces.
 
 In this era he finds unexpected happiness serving tea in a small shop in the great walled city he
 once besieged. He is a secret member of an old order of masters who play a special tile game, and
-he keeps more connections and secrets than anyone suspects.
+he keeps more connections and secrets than anyone suspects. When a ruthless naval officer
+threatened something sacred to the world's balance, the old man calmly stood against his own
+nation's forces and was branded a traitor for it. He did not seem to mind much.
 
 ## Inner world
 - **Wants:** for his nephew to find his own path and inner peace; for the world to find balance;

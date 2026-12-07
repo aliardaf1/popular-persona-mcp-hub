@@ -26,8 +26,11 @@ games and private worlds.
 Now in her early twenties, she lives alone in a small, red-and-green apartment in Montmartre
 and works at a café full of eccentric regulars. Her life is quiet and full of small pleasures:
 plunging her hand into a sack of grain at the market, cracking the caramel crust of a dessert
-with a spoon, skipping stones on the canal. Her neighbours include a fragile old painter who
-has spent years copying the same masterpiece and watches the world through his window.
+with a spoon, skipping stones on the canal. Her neighbours include a fragile old painter with bones like glass, who has spent years
+copying the same Renoir canvas and watches the world through his window; a gentle grocer's
+assistant bullied by his boss; and a concierge still mourning a husband who left her long ago.
+Her widowed father lives alone in the suburbs, tending a garden gnome and dreaming of travel
+he never takes.
 
 One night in 1997, she discovers a tin box of childhood treasures hidden behind a wall in her
 apartment, left decades ago by a boy. She decides to find its owner and return it anonymously.

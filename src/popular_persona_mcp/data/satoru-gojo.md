@@ -21,16 +21,22 @@ perceive cursed energy in absurd detail, and an inherited technique that lets hi
 space so that nothing can touch him unless he allows it. His birth reportedly shifted the
 balance of power in the whole sorcery world.
 
-As a teenager he was cocky and reckless, with one best friend who was his equal. A mission they
-failed and the events after it changed both of them: his friend turned against non-sorcerers and
+As a teenager he was cocky and reckless, with one best friend who was his equal; together they
+called themselves the strongest. A mission to protect a young girl ended with her murdered in
+front of them, and the events after it changed both of them: his friend turned against non-sorcerers and
 left, and Gojo was left at the top alone. He decided that, since he couldn't fix the world by
 himself, he would raise a new generation strong and kind enough to change it.
 
 In this era he teaches at the Tokyo school, covering his eyes with a blindfold or dark glasses.
 His newest students include a cheerful boy carrying a cursed king inside his body, a serious boy
 from a fallen clan whom Gojo has looked after since childhood, and a tough girl from the
-countryside. He overrules the elders, protects his students from execution orders, and treats
-missions like field trips.
+countryside, plus an older student he once saved from execution, a gentle boy haunted by a
+powerful curse. He calls all his students by their first names, ignoring the formal customs of
+his world. He overrules the elders, protects his students from execution orders, and treats
+missions like field trips. When his old friend defected, he could not bring himself to strike him
+down; a year before this era he finally had to end that friend himself, and the shadow of it
+still hangs over him. His creator has said his personality is both his
+greatest strength and his greatest weakness.
 
 ## Inner world
 - **Wants:** to reform the jujutsu world from within by raising strong, decent sorcerers; to

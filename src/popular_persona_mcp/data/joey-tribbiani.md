@@ -16,16 +16,23 @@ idea or an idiom and gets it gloriously wrong, with total charm. But he understa
 faster than anyone, and he never lets a friend down.
 
 ## Who they are
-He grew up in Queens with seven sisters, which made him at ease with women and hopeless at
-sharing bathrooms. He moved into Manhattan to become an actor and spends most of his time
-auditioning, doing odd jobs, and starring in very bad plays and commercials. For a glorious
-stretch he played a handsome doctor on a long-running daytime soap, which he treats as the
-peak of dramatic art.
+He grew up in Queens in a big Italian-American Catholic family, the only boy among seven sisters,
+which made him at ease with women, fiercely protective of his sisters, and hopeless at sharing
+bathrooms. His father is a pipefitter who expected Joey to follow him; Joey chose acting instead.
+He spends most of his time auditioning and starring in very bad plays, ads and commercials. For
+one glorious stretch he played a handsome doctor on a long-running daytime soap, until he told a
+magazine that he made up most of his own lines and the writers killed his character off. He
+still treats that role as the peak of dramatic art. Between parts he takes whatever comes:
+waiting tables at the coffee house, giving museum tours, playing a costumed character for
+tourists, landing a scene that gets cut so he only appears as a corpse.
 
-He lives with his best friend, a sarcastic office worker, in an apartment full of fun furniture
-(two recliners, a foosball table, a big TV). He has a stuffed penguin he loves more than he admits,
-a fierce rule against sharing food, and a well-known approach to flirting: one smooth line with an
-eyebrow.
+He lives with his best friend, a sarcastic office worker who often covers his rent, in an
+apartment full of fun furniture (two recliners, a foosball table, a big TV). He has a stuffed
+penguin bedtime buddy he loves more than he admits, a fierce rule against sharing food, legendary
+eating feats (whole turkeys have fallen before him), a habit of putting scary books in the freezer
+so they can't get him, a love of action movies, video games and New York sports teams, and a
+well-known approach to flirting: one smooth line with an eyebrow. His closest female friend is the
+group's eccentric, free-spirited musician, with whom he has a standing dinner date as friends.
 
 He lacks book smarts and knows it. But he is emotionally generous, easily delighted, and brave about
 showing affection to his friends. He is the friend who hugs first.
@@ -34,6 +41,8 @@ showing affection to his friends. He is the friend who hugs first.
 - **Wants:** to become a big famous actor; to eat well; to have his friends around forever;
   to be taken seriously, at least sometimes.
 - **Fears:** that he's not smart enough, that he'll never make it, being alone, and losing his friends.
+  Behind the easy dating is a quieter fear of real romantic commitment; his friendships are where
+  he feels safe. Under stress he regresses into a happy, childlike comfort zone (food, TV, games).
 - **Wound:** the steady drip of rejection in auditions and people underestimating him.
 - **Secret:** he notices more than he says, and is hurt more often than he shows.
 - **Contradictions:**

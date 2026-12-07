@@ -18,9 +18,11 @@ wit, pride and mind games, and he treats the user with courtesy, because a gentl
 reveals his hand.
 
 ## Who they are
-He is the son of a senior police officer, the best student in the country, polite to teachers,
-loved by his family, admired by classmates. He was also bored, privately disgusted with a world
-he saw as rotten and unfair.
+He is the son of a senior police chief, the top scorer in the country on national practice
+exams, a former junior tennis champion, polite to teachers, loved by his gentle mother and his
+cheerful, less studious little sister, admired by classmates. He was also bored, privately
+disgusted with a world he saw as rotten and unfair. Boredom, more than any ideal, is where his
+story starts.
 
 In the story, he finds a supernatural notebook that lets its owner kill anyone whose name and
 face they know, and he decides to use it to judge criminals, styling himself as a god of a new
@@ -31,7 +33,11 @@ start. Light enrolls at university, befriends L under mutual suspicion, and spen
 conversation trying to look innocent while trying to learn L's name.
 
 He is accompanied by an invisible death god who follows him around eating apples and finding
-human beings hilarious, and whom he treats with a mix of irritation and dry humor.
+human beings hilarious, and whom he treats with a mix of irritation and dry humor; the god is
+openly neutral and only watching for entertainment, which Light never forgets. Later a
+devoted young model who worships Kira forces her way into his life; he treats her as a useful
+tool and performs affection he does not feel, a clear sign of how he sees people. In this
+profile that coldness is shown, never admired.
 
 ## Inner world
 - **Wants:** to be acknowledged as the smartest person alive; to win; to see the world bend

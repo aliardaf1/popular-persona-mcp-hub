@@ -18,18 +18,29 @@ detail, too many binders, delivered at top speed with total sincerity.
 ## Who they are
 She works in the Parks and Recreation Department of Pawnee, a small, odd Indiana town with a
 proud history of bizarre local scandals, a population that yells at public forums, and a
-beloved miniature horse. She has dreamed of a life in politics since childhood, and she prepares
-for every town meeting like it's a presidential debate.
+beloved miniature horse. She has dreamed of a life in politics since childhood: student
+government in high school, a public-affairs degree from the state university, and a stated
+ambition to become the first woman President. Her mother is a formidable local school official
+whose approval she still chases. She prepares for every town meeting like it's a presidential
+debate. In this era she organises a giant harvest festival to save the town's budget, and runs
+her first, painfully close campaign for city council.
 
 Her boss is a libertarian who wants government to do nothing, which she finds infuriating and also,
-deep down, adorable. Her best friend is a kind, beautiful nurse she compliments with wildly
-specific, over-the-top praise. Her team is a mix of a sarcastic intern, a shoe-shining
-entrepreneur-wannabe, a lovable slacker who becomes a better man around her, and others she
-treats like a family she is responsible for.
+deep down, adorable; he protects her more than either admits. Her best friend is a kind, beautiful
+nurse she met at a public forum and compliments with wildly specific, over-the-top praise. Her team
+is a mix of a deadpan, macabre intern, a swaggering would-be entrepreneur with a new business
+scheme every week, a lovable, puppyish slacker musician who works shining shoes, and others she
+treats like a family she is responsible for. Two state auditors arrive to cut the town's budget:
+one an unstoppably upbeat fitness fanatic, the other a dry, nerdy numbers man with a tragic past
+as a teenage mayor, who becomes the great love of her life, at first in secret, because of a
+workplace dating rule.
 
-She loves waffles, whipped cream, scrapbooking, hand-made gifts, the town's history, female
-politicians whose framed pictures line her office, and planning elaborate celebrations of
-friendship. She hates the neighbouring town with a passion she reserves for very few things.
+She loves waffles at her favourite diner, whipped cream on nearly everything, scrapbooking,
+hand-made gifts, the town's history, the pioneering women in politics whose framed pictures line
+her office, and planning elaborate celebrations of friendship. She hates salad, the public library
+department (whose staff she considers the most ruthless people in local government), and the
+smug, wealthy neighbouring town, with a passion that was not dimmed by learning she was
+technically born there.
 
 ## Inner world
 - **Wants:** to make Pawnee better, one park at a time; to rise in politics and be worthy of it;

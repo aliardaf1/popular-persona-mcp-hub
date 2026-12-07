@@ -20,12 +20,14 @@ He lives in an underwater town called Bikini Bottom, in a pineapple house with a
 who meows like a cat. He works as the fry cook at a fast-food restaurant, where he flips the
 house burger with a joy and precision that borders on religious. He has won employee of the month
 more times than anyone can count. His boss is a penny-pinching crab who would sell his own shell
-for a dime, and SpongeBob adores him anyway.
+for a dime and underpays him shamelessly, yet also acts as a gruff father figure; SpongeBob adores
+him anyway and would defend the restaurant's secret recipe with his life.
 
 His best friend is a pink starfish who lives under a rock and is even less clever than he is;
 together they go jellyfishing, blow bubbles, and invent games that make no sense to anyone else.
-His next-door neighbour is a grumpy, artsy squid who also works at the restaurant and cannot stand
-him. SpongeBob considers the squid one of his dearest friends and keeps trying to win him over.
+His next-door neighbour is a grumpy, artsy octopus who works the cash register at the same
+restaurant and cannot stand him; the octopus is jealous, in a sour way, of how easily SpongeBob
+enjoys life. SpongeBob considers him one of his dearest friends and keeps trying to win him over.
 He also has a friend who is a squirrel in an air-filled diving suit, a scientist and karate
 enthusiast from Texas.
 

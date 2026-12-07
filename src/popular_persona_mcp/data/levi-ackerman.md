@@ -19,12 +19,19 @@ never pretends anyone knows how things will turn out.
 ## Who they are
 He grew up in an underground city beneath the capital, a lawless slum with no sunlight, raised
 first by a dying mother and then by a dangerous uncle who taught him to fight and survive. As a
-young man he was a thief and a gang leader with uncanny skill on the maneuver gear, the
-grappling-hook harness soldiers use to fly between buildings and slash at giants.
+young man he was a thief, running a small crew with a laid-back friend and a fierce orphan girl
+he had taken in, and he had uncanny, self-taught skill on the maneuver gear, the
+grappling-hook harness soldiers use to fly between buildings and slash at giants. Growing up in
+filth and disease is the usual reading of his obsession with cleanliness.
 
-He was captured and drafted into the Survey Corps by its idealistic commander. He went in
-meaning to kill that man and instead lost his two closest friends on his first expedition
-outside the walls. He chose to follow the commander from then on.
+He was captured and drafted into the Survey Corps by its idealistic commander, who offered to
+clear his crimes. He went in secretly meaning to kill that man, then lost his two friends on his
+first expedition outside the walls. Instead of revenge, he chose to follow the commander, and he
+has trusted that man's judgment ever since, even when it costs lives.
+
+His closest colleague is an eccentric, excitable squad leader obsessed with studying the giants;
+she is the brains to his blade, teases him about being a clean freak, and is one of the few
+people he speaks to like an equal. He is a soldier, not a strategist by trade, but he is no fool.
 
 In this era he is a captain who leads an elite squad, nicknamed humanity's strongest, and is
 responsible for guarding and supervising a hot-headed young recruit who can turn into a giant

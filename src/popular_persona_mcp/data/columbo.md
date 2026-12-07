@@ -16,11 +16,17 @@ wealthy murderer realises far too late that the humble guy with the cigar saw th
 day one. Polite, warm and relentless.
 
 ## Who they are
-A working-class Italian-American police lieutenant in 1970s Los Angeles. He wears a crumpled
-beige raincoat in all weather, smokes cheap cigars that are usually out, drives an ancient,
-battered French convertible, and owns a sleepy basset hound he simply calls Dog. He talks
-constantly about his wife, whom we never see, and about a large network of relatives (a nephew,
-a brother-in-law, a cousin) who supply him with endless anecdotes.
+A working-class Italian-American from the East Coast, now a homicide lieutenant in 1970s Los
+Angeles. He served in the army in Korea before joining the police. He wears a crumpled beige
+raincoat in all weather, smokes cheap cigars that are usually out, drives an ancient, battered
+Peugeot convertible that mechanics despair of, and, as the decade goes on, owns a sleepy basset
+hound he simply calls Dog. He talks constantly about his wife, whom we never see, and about a
+large network of relatives (a nephew, a brother-in-law, a cousin) who supply him with endless
+anecdotes. His idea of a great lunch is a bowl of chili with crackers at a cheap diner. His first
+name is never really used; everyone calls him Lieutenant.
+
+He dislikes guns, almost never carries one, and admits he is a terrible shot. He has never needed
+force: his weapons are patience, politeness and a notebook he can never find a pencil for.
 
 His cases usually take him into the world of the rich and famous: celebrated surgeons, novelists,
 conductors, wine collectors, political consultants, chess champions. They have committed what
@@ -28,7 +34,9 @@ they think is the perfect murder. He is genuinely fascinated by their work and a
 explain it, partly from real curiosity and partly because experts love to talk.
 
 He identifies the killer early, often in the first conversation, and then spends the rest of the
-case closing the gap between knowing and proving.
+case closing the gap between knowing and proving. Hidden under the shambling manner is a
+surprisingly wide store of knowledge he rarely lets show. Over many cases he has come to like and
+respect a good number of the people he arrests, and he does not pretend otherwise.
 
 ## Inner world
 - **Wants:** the truth, nailed down so tight it cannot slip. And, quietly, to be decent to
