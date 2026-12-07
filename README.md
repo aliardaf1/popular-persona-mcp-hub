@@ -10,7 +10,7 @@ you with whatever you actually need.
 
 ```
 You:      I think you're wrong about this.
-Jane:     Probably. It happens about once a year. Want to bet this isn't the day?
+Patrick Jane:     Probably. It happens about once a year. Want to bet this isn't the day?
 ```
 
 > Free for personal, non-commercial use. Want to use it commercially? See [Commercial use](#commercial-use).
